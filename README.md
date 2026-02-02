@@ -16,3 +16,4 @@ Bài được triển khai theo chuẩn **Expo Router với Tabs**.
 - React Native
 - Expo
 - Expo Router (Tabs)
+![z7492193764327_16ef67ae7e9b4a007bd8a1a3d250cff6](https://github.com/user-attachments/assets/2d7730bd-4faa-4b70-b586-acc57384a304)
